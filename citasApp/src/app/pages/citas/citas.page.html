@@ -1,0 +1,32 @@
+<ion-content>
+
+  <div class="app-wrapper">
+    <div class="app-container ion-padding">
+
+      <h2>Agregar nueva cita</h2>
+
+      <ion-item>
+        <ion-input placeholder="Escribe una frase" [(ngModel)]="nuevaFrase"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-input placeholder="Autor" [(ngModel)]="nuevoAutor"></ion-input>
+      </ion-item>
+
+      <ion-button class="btn-custom" (click)="agregarCita()">
+        Agregar cita
+      </ion-button>
+
+      <hr>
+
+      <app-cita-card
+        *ngFor="let cita of citas; let i = index"
+        [frase]="cita.frase"
+        [autor]="cita.autor"
+        (eliminar)="eliminarCita(i)">
+      </app-cita-card>
+
+    </div>
+  </div>
+
+</ion-content>

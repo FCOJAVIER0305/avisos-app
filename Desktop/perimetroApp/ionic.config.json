@@ -1,0 +1,7 @@
+{
+  "name": "perimetroApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

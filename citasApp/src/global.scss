@@ -1,0 +1,70 @@
+@import "@ionic/angular/css/core.css";
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import "@ionic/angular/css/display.css";
+
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/text-transformation.css";
+@import "@ionic/angular/css/flex-utils.css";
+
+@import '@ionic/angular/css/palettes/dark.system.css';
+
+body {
+  --ion-text-color: #ffffff;
+  background: url('/assets/fondo.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+ion-content {
+  --background: transparent;
+}
+
+ion-card {
+  background: rgba(42, 42, 64, 0.9);
+  color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.6);
+  margin-bottom: 15px;
+}
+
+ion-card p {
+  font-size: 18px;
+  font-style: italic;
+}
+
+ion-card small {
+  display: block;
+  text-align: right;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.btn-custom {
+  width: 140px;
+  height: 38px;
+  margin: 8px auto;
+  --border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(42, 42, 64, 0.85);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 15px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.8);
+}
