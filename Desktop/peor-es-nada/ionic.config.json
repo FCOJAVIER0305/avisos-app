@@ -1,0 +1,7 @@
+{
+  "name": "pero-es-nada",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

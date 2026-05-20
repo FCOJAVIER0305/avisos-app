@@ -1,0 +1,26 @@
+.fondo {
+  --background: #f4f5f8;
+}
+
+.contenedor {
+
+  max-width: 700px;
+
+  margin: auto;
+}
+
+ion-card {
+
+  border-radius: 15px;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.imagen-preview {
+
+  width: 100%;
+
+  margin-top: 15px;
+
+  border-radius: 10px;
+}

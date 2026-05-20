@@ -1,0 +1,94 @@
+<ion-header>
+  <ion-toolbar color="primary">
+
+    <ion-title>
+      Crear Aviso
+    </ion-title>
+
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding fondo">
+
+  <div class="contenedor">
+
+    <form [formGroup]="formulario">
+
+      <ion-card>
+
+        <ion-card-content>
+
+          <ion-item>
+            <ion-label position="stacked">
+              Título
+            </ion-label>
+
+            <ion-input
+              formControlName="titulo">
+            </ion-input>
+          </ion-item>
+
+          <ion-text
+            color="danger"
+            *ngIf="formulario.get('titulo')?.touched &&
+                   formulario.get('titulo')?.invalid">
+
+            El título debe tener mínimo 5 caracteres
+
+          </ion-text>
+
+          <ion-item class="ion-margin-top">
+
+            <ion-label position="stacked">
+              Descripción
+            </ion-label>
+
+            <ion-textarea
+              formControlName="descripcion">
+            </ion-textarea>
+
+          </ion-item>
+
+          <ion-text
+            color="danger"
+            *ngIf="formulario.get('descripcion')?.touched &&
+                   formulario.get('descripcion')?.invalid">
+
+            La descripción debe tener mínimo 20 caracteres
+
+          </ion-text>
+
+          <ion-button
+            expand="block"
+            class="ion-margin-top"
+            (click)="tomarFoto()">
+
+            Tomar Foto
+
+          </ion-button>
+
+          <img
+            *ngIf="imagen"
+            [src]="imagen"
+            class="imagen-preview"
+          />
+
+          <ion-button
+            expand="block"
+            color="success"
+            class="ion-margin-top"
+            (click)="guardarAviso()">
+
+            Guardar Aviso
+
+          </ion-button>
+
+        </ion-card-content>
+
+      </ion-card>
+
+    </form>
+
+  </div>
+
+</ion-content>

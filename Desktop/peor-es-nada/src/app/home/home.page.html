@@ -1,0 +1,36 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      Mis Avisos
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Mis Avisos</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <!-- 🔵 LISTA DE AVISOS -->
+  <ng-container *ngIf="avisos.length > 0; else sinAvisos">
+
+    <app-aviso-card
+      *ngFor="let aviso of avisos"
+      [aviso]="aviso"
+      (eliminar)="eliminarAviso($event)">
+    </app-aviso-card>
+
+  </ng-container>
+
+  <!-- 🔴 MENSAJE SI NO HAY AVISOS -->
+  <ng-template #sinAvisos>
+    <div id="container">
+      <strong>No hay avisos aún</strong>
+      <p>Crea tu primer aviso para comenzar</p>
+    </div>
+  </ng-template>
+
+</ion-content>
